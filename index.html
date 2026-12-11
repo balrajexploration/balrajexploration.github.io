@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balraj Ramalingam</title>
+<meta name="claude:search" content="A professional profile website for a senior embedded software architect in the automotive industry. Visitors read a career summary, a layered platform-architecture illustration, a career path, areas of expertise, key achievements, certifications and contact links. It looks like a precision instrument panel in aluminium grey, black and signal orange, similar to a personal portfolio or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&display=swap">
+<style>
+/* VOICE: calm, exact, senior engineer; no hype.
+   IDEA: a precision instrument / platform datasheet.
+   PICTURE: a mixed-criticality platform stack: SoC, hypervisor, QNX / Linux / AUTOSAR partitions.
+   COLOUR and TYPE: aluminium, black, orange pointer; Geist.
+   LAYOUT: hero with stack, one long horizontal career scale, then grids and a black contact band. */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#ecedef);--mute:light-dark(#5b5f66,#9aa0a8);--line:light-dark(#c9cbd0,#2e3136);--or:#ff4f00;--blk:light-dark(#111214,#0a0a0b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;font-weight:600}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.lede{color:var(--mute);max-width:62ch;margin:.6em 0 0;font-size:17px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:600;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav b i{width:10px;height:10px;border-radius:50%;background:var(--or)}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:8px 0}
+nav a:hover{color:var(--ink)}
+@media(max-width:600px){nav .links{display:none}}
+</style>
+<nav><div class="wrap"><b><i></i>Balraj Ramalingam</b><span class="links" style="display:flex;gap:22px;flex-wrap:wrap"><a href="#career">Career</a><a href="#expertise">Expertise</a><a href="#highlights">Highlights</a><a href="#contact">Contact</a></span></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.035em;font-weight:700}
+.role{font-size:clamp(19px,2vw,23px);font-weight:500;margin:18px 0 0;max-width:30ch}
+.role em{font-style:normal;color:var(--or)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15px}
+.meta li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-right:8px;vertical-align:middle}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:500;border:1px solid var(--ink)}
+.btn.p{background:var(--or);border-color:var(--or);color:#fff}
+.stack{width:100%;height:auto;display:block}
+.stack text{font-family:Geist,system-ui,sans-serif}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <h1>Balraj Ramalingam</h1>
+    <p class="role">Senior Embedded Software Architect &amp; Technical Lead — building <em>mixed-criticality</em> automotive platforms.</p>
+    <p class="lede">Around 20 years across automotive and industrial embedded systems: from board bring-up and BSPs to hypervisor-based ADAS and cockpit compute, designed to meet ISO 26262 and ASPICE.</p>
+    <ul class="meta"><li>Robert Bosch GmbH, Schwieberdingen</li><li>Karlsruhe, Germany</li><li>English · German (B2) · Tamil</li></ul>
+    <div class="cta"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="#career">View career</a></div>
+  </div>
+  <svg class="stack" viewBox="0 0 560 470" role="img" aria-label="Diagram of a mixed-criticality platform: SoC hardware, a Type-1 hypervisor, and QNX, Linux and AUTOSAR partitions">
+    <defs>
+      <linearGradient id="al" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#d4d6da"/></linearGradient>
+      <linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c30"/><stop offset="1" stop-color="#111214"/></linearGradient>
+      <linearGradient id="or" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#e84500"/></linearGradient>
+      <filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000" flood-opacity=".18"/></filter>
+    </defs>
+    <!-- partitions -->
+    <g filter="url(#sh)">
+      <rect x="20" y="20" width="164" height="190" rx="14" fill="url(#dk)"/>
+      <rect x="198" y="20" width="164" height="190" rx="14" fill="url(#al)" stroke="#c4c7cc"/>
+      <rect x="376" y="20" width="164" height="190" rx="14" fill="url(#al)" stroke="#c4c7cc"/>
+    </g>
+    <g font-size="12" fill="#ff4f00" font-weight="600"><text x="38" y="48">ASIL partition</text></g>
+    <g font-size="12" fill="#5b5f66" font-weight="600"><text x="216" y="48">QM partition</text><text x="394" y="48">Real-time</text></g>
+    <g font-size="22" font-weight="700"><text x="38" y="82" fill="#fff">QNX</text><text x="216" y="82" fill="#111214">Linux</text><text x="394" y="82" fill="#111214">AUTOSAR</text></g>
+    <g font-size="12.5" fill="#b9bdc4"><text x="38" y="108">Safety OS</text><text x="38" y="128">Safe HMI monitor</text></g>
+    <g font-size="12.5" fill="#5b5f66"><text x="216" y="108">Yocto · kernel</text><text x="216" y="128">Drivers · infotainment</text><text x="394" y="108">Classic · Adaptive</text><text x="394" y="128">SOME/IP · DoIP</text></g>
+    <g fill="none" stroke-width="2"><rect x="38" y="150" width="128" height="40" rx="8" stroke="#3a3d42"/><rect x="216" y="150" width="128" height="40" rx="8" stroke="#c4c7cc"/><rect x="394" y="150" width="128" height="40" rx="8" stroke="#c4c7cc"/></g>
+    <g fill="#ff4f00"><rect x="46" y="166" width="70" height="8" rx="4"/></g>
+    <g fill="#9aa0a8"><rect x="224" y="166" width="96" height="8" rx="4"/><rect x="402" y="166" width="54" height="8" rx="4"/></g>
+    <!-- inter-VM bus -->
+    <path d="M102 210v22M280 210v22M458 210v22" stroke="#ff4f00" stroke-width="3"/>
+    <!-- hypervisor -->
+    <g filter="url(#sh)"><rect x="20" y="232" width="520" height="72" rx="14" fill="url(#or)"/></g>
+    <text x="40" y="264" font-size="20" font-weight="700" fill="#fff">Type-1 hypervisor</text>
+    <text x="40" y="287" font-size="13" fill="#ffe2d3">Spatial &amp; temporal isolation · virtio · inter-VM communication</text>
+    <path d="M140 304v22M280 304v22M420 304v22" stroke="#5b5f66" stroke-width="3"/>
+    <!-- SoC -->
+    <g filter="url(#sh)"><rect x="20" y="326" width="520" height="124" rx="14" fill="url(#dk)"/></g>
+    <text x="40" y="358" font-size="20" font-weight="700" fill="#fff">SoC &amp; board</text>
+    <text x="40" y="380" font-size="13" fill="#9aa0a8">BSP · bring-up · boot chain · TRACE32</text>
+    <g font-size="12" font-weight="600" fill="#ecedef">
+      <rect x="40" y="398" width="112" height="34" rx="8" fill="#2a2c30"/><text x="60" y="420">R-Car H3</text>
+      <rect x="162" y="398" width="112" height="34" rx="8" fill="#2a2c30"/><text x="185" y="420">SA8195</text>
+      <rect x="284" y="398" width="112" height="34" rx="8" fill="#2a2c30"/><text x="306" y="420">TDA4VH</text>
+      <rect x="406" y="398" width="114" height="34" rx="8" fill="none" stroke="#ff4f00"/><text x="428" y="420" fill="#ff4f00">Cortex-A/R/M</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+.dark{background:var(--blk);color:#ecedef}
+.dark .lede{color:#9aa0a8}
+.scale{position:relative;margin-top:48px;overflow-x:auto;padding-bottom:8px}
+.track{display:grid;grid-template-columns:repeat(5,minmax(200px,1fr));min-width:1000px;position:relative}
+.track::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:#3a3d42}
+.stop{position:relative;padding:0 22px 0 0}
+.tick{width:32px;height:32px;border-radius:50%;border:2px solid #5b5f66;background:var(--blk);position:relative;display:grid;place-items:center;font:500 13px "Geist Mono",monospace;color:#9aa0a8}
+.stop.now .tick{border-color:var(--or);background:var(--or);color:#fff}
+.stop h3{font-size:19px;margin:20px 0 4px}
+.stop .co{color:var(--or);font-size:14px;font-weight:500}
+.stop p{color:#b9bdc4;font-size:15px;margin:10px 0 0}
+.hint{color:#9aa0a8;font-size:13px;margin-top:14px}
+@media(min-width:1060px){.hint{display:none}}
+</style>
+<section class="band dark" id="career"><div class="wrap">
+  <h2>Career path</h2>
+  <p class="lede">From embedded engineering in India to architecting safety-critical vehicle platforms in Germany, where I have lived and worked for around 16 years.</p>
+  <div class="scale" tabindex="0" aria-label="Career timeline"><div class="track" id="track"></div></div>
+  <p class="hint">Scroll sideways to see the full path →</p>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-size:19px;display:flex;align-items:center;gap:10px}
+.card h3 span{font:500 12px "Geist Mono",monospace;color:var(--or)}
+.card p{color:var(--mute);font-size:15px;margin:10px 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+</style>
+<section class="band" id="expertise"><div class="wrap">
+  <h2>Areas of expertise</h2>
+  <p class="lede">Deep, hands-on knowledge across the full embedded stack — from silicon bring-up to service-oriented vehicle software.</p>
+  <div class="grid" id="skills"></div>
+</div></section>
+
+<style>
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0;margin-top:40px;border-top:2px solid var(--ink)}
+.hl article{padding:26px 26px 26px 0;border-bottom:1px solid var(--line)}
+.hl .n{font:600 clamp(30px,4vw,44px)/1 Geist,sans-serif;color:var(--or);letter-spacing:-.03em}
+.hl h3{font-size:20px;margin:14px 0 8px}
+.hl p{margin:0;color:var(--mute);font-size:15.5px;max-width:52ch}
+</style>
+<section class="band" id="highlights" style="padding-top:0"><div class="wrap">
+  <h2>Selected highlights</h2>
+  <div class="hl" id="hl"></div>
+</div></section>
+
+<style>
+.cred{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:40px}
+.cred div{border-left:3px solid var(--or);padding:4px 0 4px 18px}
+.cred b{display:block;font-size:17px;font-weight:600}
+.cred span{color:var(--mute);font-size:15px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Certifications &amp; education</h2>
+  <div class="cred">
+    <div><b>iSAQB CPSA-F</b><span>Certified Professional for Software Architecture, Foundation Level</span></div>
+    <div><b>SAFe 6 PO/PM</b><span>Product Owner / Product Manager, Scaled Agile Framework</span></div>
+    <div><b>B.E. Electronics &amp; Communication</b><span>Thesis: autonomous line-following, mine-detecting robot</span></div>
+    <div><b>Languages</b><span>English (professional) · German (B2) · Tamil (native)</span></div>
+  </div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
+.contact h2{font-size:clamp(32px,4.4vw,52px)}
+.links2{display:grid;gap:10px}
+.links2 a,.links2 div{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;padding:0 20px;border:1px solid #3a3d42;border-radius:12px;text-decoration:none}
+.links2 a:hover{border-color:var(--or)}
+.links2 small{color:#9aa0a8;font-size:14px;overflow-wrap:anywhere;text-align:right}
+footer{color:#9aa0a8;font-size:13px;margin-top:56px;padding-top:20px;border-top:1px solid #2e3136;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="contact"><div class="wrap">
+  <div class="contact">
+    <div>
+      <h2>Let's build safe, reliable vehicle platforms together.</h2>
+      <p class="lede">Open to conversations about platform architecture, technical leadership and embedded systems roles.</p>
+    </div>
+    <div class="links2">
+      <a href="https://github.com/balrajexploration">GitHub <small>github.com/balrajexploration</small></a>
+      <div>LinkedIn <small>Add your profile link</small></div>
+      <div>Email <small>Add your email address</small></div>
+    </div>
+  </div>
+  <footer><span>© 2026 Balraj Ramalingam</span><span>Karlsruhe, Germany</span></footer>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const career=[
+ ["Robert Bosch Engineering & Solutions","India","Embedded software engineering for automotive systems — the start of the journey."],
+ ["Huber Fahrzeugtechnik","Germany","Vehicle and industrial embedded software development."],
+ ["Liebherr Elektronik","Germany","Embedded platforms for industrial and mobile machinery electronics."],
+ ["Visteon Electronics Germany","Germany","Cockpit compute platforms; bare-metal Type-1 hypervisor on Renesas R-Car H3, shown at CES 2018."],
+ ["Robert Bosch GmbH","Schwieberdingen · current","Senior Embedded Software Architect & Technical Lead for mixed-criticality and ADAS platforms."]
+];
+document.getElementById('track').innerHTML=career.map((c,i)=>`<div class="stop${i===career.length-1?' now':''}"><div class="tick">${i+1}</div><h3>${esc(c[0])}</h3><div class="co">${esc(c[1])}</div><p>${esc(c[2])}</p></div>`).join('');
+
+const skills=[
+ ["Platform architecture","ARCH","Mixed-criticality platforms that separate safety and QM functions on one SoC.",["Mixed criticality","Hypervisors","ADAS compute","iSAQB"]],
+ ["Operating systems","OS","Production experience on safety and general-purpose operating systems.",["QNX","Embedded Linux","Yocto","FreeRTOS"]],
+ ["AUTOSAR","SW","Classic BSW stack ownership and Adaptive platform architecture.",["Classic BSW","Adaptive ara::com","SOME/IP","PduR · SoAd"]],
+ ["Bring-up & BSP","HW","Bringing new boards to life, from boot chain to drivers.",["R-Car H3","SA8195","TDA4VH","TRACE32"]],
+ ["Functional safety","SAFE","Safety concepts and monitoring for safety-critical products.",["ISO 26262","ASPICE","Safe HMI monitor","Failure management"]],
+ ["Vehicle networking","NET","Automotive Ethernet and diagnostics in virtualised deployments.",["Automotive Ethernet","VLAN · TSN","DoIP","SOME/IP-SD"]],
+ ["Linux kernel","KRN","Kernel development, drivers, memory and performance analysis.",["Device drivers","Kernel 6.6 LTS","perf · LTTng","cyclictest"]],
+ ["Leadership","LEAD","Technical lead for architecture decisions and cross-site teams.",["Tech leadership","SAFe PO/PM","Standards","Mentoring"]]
+];
+document.getElementById('skills').innerHTML=skills.map(s=>`<div class="card"><h3>${esc(s[0])}<span>${esc(s[1])}</span></h3><p>${esc(s[2])}</p><ul class="tags">${s[3].map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');
+
+const hl=[
+ ["CES 2018","Hypervisor on R-Car H3","Bare-metal Type-1 hypervisor on Renesas R-Car H3, demonstrated at CES 2018 during my time at Visteon."],
+ ["Standard","Bosch failure-management architecture","Reference architecture for failure management, adopted as a Bosch harmonised standard."],
+ ["Safety","Safe HMI display monitoring","Architecture for safe display monitoring using MISR-based CRC checks and fault-detection time handling."],
+ ["~20 yrs","Automotive & industrial embedded","Two decades across five companies, from India to Germany — including about seven years at Bosch as lead engineer and architect."]
+];
+document.getElementById('hl').innerHTML=hl.map(h=>`<article><div class="n">${esc(h[0])}</div><h3>${esc(h[1])}</h3><p>${esc(h[2])}</p></article>`).join('');
+}
+</script>
+</body>
+</html>
